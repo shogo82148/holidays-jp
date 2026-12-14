@@ -23,7 +23,7 @@ workflows:
     '.github/workflows/update.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-go@v7.1.0'
-        - 'shogo82148/actions-commit-and-create-pr@v1.1.4'
+        - 'shogo82148/actions-commit-and-create-pr@v1.2.0'
         - 'shogo82148/actions-github-app-token@v1.3.4'
 dependencies:
     'actions/checkout@v7.0.1':
@@ -61,9 +61,9 @@ dependencies:
         commit: 'sha1-270c1a9c3d02d0bcfef22c516e4f3c9b6ab0c547'
         owner_id: 1157344
         repo_id: 224426632
-    'shogo82148/actions-commit-and-create-pr@v1.1.4':
-        ref: 'v1.1.4'
-        commit: 'sha1-b1322fe9da4037e9720e34ea221997cffcd3498d'
+    'shogo82148/actions-commit-and-create-pr@v1.2.0':
+        ref: 'v1.2.0'
+        commit: 'sha1-0ecf881f81ed3895a4f5075706be85bbd2cf537d'
         owner_id: 1157344
         repo_id: 443524796
     'shogo82148/actions-github-app-token@v1.3.4':
