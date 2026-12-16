@@ -15,7 +15,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'reviewdog/action-actionlint@v1.85.0'
         - 'reviewdog/action-golangci-lint@v2.10.2'
-        - 'shogo82148/actions-cfn-lint@v4.88.1'
+        - 'shogo82148/actions-cfn-lint@v4.90.0'
     '.github/workflows/test.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-go@v7.1.0'
@@ -56,9 +56,9 @@ dependencies:
         commit: 'sha1-284129a3ac23bc5d8ac1522e0b6511df74a8836d'
         owner_id: 48765237
         repo_id: 208542589
-    'shogo82148/actions-cfn-lint@v4.88.1':
-        ref: 'v4.88.1'
-        commit: 'sha1-270c1a9c3d02d0bcfef22c516e4f3c9b6ab0c547'
+    'shogo82148/actions-cfn-lint@v4.90.0':
+        ref: 'v4.90.0'
+        commit: 'sha1-2281e48f53528002fef6af3eef36f74449f77716'
         owner_id: 1157344
         repo_id: 224426632
     'shogo82148/actions-commit-and-create-pr@v1.1.4':
